@@ -1,0 +1,47 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int opcio;
+
+        do {
+            System.out.println("\n=== AGENDA DE CONTACTES ===");
+            System.out.println("1. Afegir contacte");
+            System.out.println("2. Modificar contacte");
+            System.out.println("3. Esborrar contacte");
+            System.out.println("4. Cercar contacte");
+            System.out.println("5. Llistar contactes");
+            System.out.println("0. Sortir");
+            System.out.print("Escull una opció: ");
+
+            opcio = scanner.nextInt();
+
+            switch (opcio) {
+                case 1:
+                    System.out.println("Has escollit l'opció que permet afegir un contacte");
+                    break;
+                case 2:
+                    System.out.println("Has escollit l'opció que permet modificar un contacte");
+                    break;
+                case 3:
+                    System.out.println("Has escollit l'opció que permet esborrar un contacte");
+                    break;
+                case 4:
+                    System.out.println("Has escollit l'opció que permet cercar un contacte");
+                    break;
+                case 5:
+                    System.out.println("Has escollit l'opció que permet llistar els contactes");
+                    break;
+                case 0:
+                    System.out.println("Has escollit l'opció de sortir de l'agenda");
+                    break;
+                default:
+                    System.out.println("Opció no vàlida. Si us plau, escull una opció del menú.");
+                    break;
+            }
+        } while (opcio != 0);
+
+        scanner.close();
+    }
+}
